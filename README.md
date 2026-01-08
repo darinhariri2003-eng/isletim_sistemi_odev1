@@ -1,0 +1,1 @@
+# isletim_sistemi_odev1
